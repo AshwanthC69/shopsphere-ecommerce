@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">ShopSphere product image coming soon</title>
+  <desc id="desc">A warm neutral placeholder with a simple ShopSphere mark.</desc>
+  <rect width="800" height="800" fill="#eee9df"/>
+  <circle cx="400" cy="350" r="96" fill="#e2d8c9"/>
+  <path d="M400 286c-35 0-62 29-62 64 0 48 62 99 62 99s62-51 62-99c0-35-27-64-62-64Z" fill="#c76543" opacity=".88"/>
+  <circle cx="400" cy="350" r="20" fill="#f8f6f1"/>
+  <text x="400" y="540" text-anchor="middle" fill="#15273d" font-family="Georgia, serif" font-size="30">ShopSphere</text>
+  <text x="400" y="576" text-anchor="middle" fill="#8c8b84" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">IMAGE COMING SOON</text>
+</svg>
