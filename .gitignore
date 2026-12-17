@@ -41,3 +41,10 @@ htmlcov/
 backend/instance/
 *.sqlite3
 *.env.backup
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Supabase CLI temporary files
+supabase/.temp/
+!.env.example
