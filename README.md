@@ -25,7 +25,28 @@ ShopSphere provides an e-commerce experience with product browsing, shopping car
 
 ## System Architecture – Stage 1
 
-![ShopSphere Stage 1 Self-Hosted Deployment Architecture](docs/architecture/stage-1-self-hosted-architecture.png)
+                 Customer Browser
+                        |
+                        | HTTP
+                        v
+                 Nginx Web Server
+                    Port 80
+                        |
+              +---------+---------+
+              |                   |
+              v                   v
+       React Frontend        API Requests
+       Static Build               |
+                                  v
+                           FastAPI / Uvicorn
+                            127.0.0.1:8000
+                                  |
+                                  v
+                             PostgreSQL
+                              Port 5432
+
+                 Supabase Auth
+                 External Service
 
 ### Visual Architecture Diagram
 
