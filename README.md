@@ -1,4 +1,4 @@
-# ShopSphere – Full-Stack E-Commerce Platform
+# ShopSphere – Full-Stack E-Commerce Application | Cloud & DevOps Deployment Project
 
 ShopSphere is a full-stack e-commerce application developed to gain hands-on experience in application development, Linux administration, web server configuration, database integration, deployment, and infrastructure operations.
 
